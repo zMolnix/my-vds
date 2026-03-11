@@ -1,0 +1,113 @@
+# Video Content Analyzer Configuration
+
+video:
+  # Supported video formats
+  supported_formats:
+    - mp4
+    - avi
+    - mov
+    - mkv
+    - webm
+  
+  # Frame sampling rate in seconds (extract one frame every N seconds)
+  frame_sampling_rate: 2.0
+
+visual:
+  # Vision-language model for image captioning
+  model: "none"  # Disable heavy AI model
+  
+  # Device for model inference: "cuda" for GPU, "cpu" for CPU
+  device: "cpu"
+  
+  # Batch size for processing multiple frames
+  batch_size: 1
+  
+  # Scene change detection threshold (0.0 to 1.0)
+  scene_change_threshold: 0.3
+
+audio:
+  # Whisper model size: tiny, base, small, medium, large
+  # Larger models are more accurate but slower
+  whisper_model: "tiny"
+  
+  # Device for model inference
+  device: "cpu"
+  
+  # Language code for transcription (null for auto-detect)
+  # Examples: "ru", "uk", "be", "pl", "zh", "ja", "en"
+  language: null
+  
+  # Enable speaker diarization (experimental)
+  speaker_diarization: false
+
+summarization:
+  # OpenAI model for content summarization
+  model: "gpt-4"
+  
+  # Maximum tokens for summary generation
+  max_tokens: 2000
+  
+  # Temperature for text generation (0.0 to 1.0)
+  # Lower values are more deterministic
+  temperature: 0.7
+  
+  # Enable retry logic for API calls
+  enable_retry: true
+  
+  # Maximum retry attempts
+  max_retries: 3
+
+output:
+  # Output format (currently only txt supported)
+  format: "txt"
+  
+  # Text encoding for output files
+  encoding: "utf-8"
+  
+  # Overwrite existing files (false = create unique filename)
+  overwrite: false
+  
+  # Include timestamps in report
+  include_timestamps: true
+  
+  # Include confidence scores
+  include_confidence: false
+
+analysis:
+  # Analysis mode presets
+  modes:
+    quick:
+      frame_sampling_rate: 5.0
+      whisper_model: "tiny"
+      max_frames: 50
+    
+    detailed:
+      frame_sampling_rate: 1.0
+      whisper_model: "base"
+      max_frames: 500
+
+logging:
+  # Logging level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+  
+  # Log file path (null for console only)
+  file: "video_analyzer.log"
+  
+  # Log format
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  # Enable progress bars
+  show_progress: true
+
+performance:
+  # Enable GPU acceleration if available
+  use_gpu: true
+  
+  # Number of worker threads for parallel processing
+  num_workers: 4
+  
+  # Maximum video duration in seconds (0 = no limit)
+  max_video_duration: 0
+  
+  # Memory limit in GB (0 = no limit)
+  memory_limit: 0

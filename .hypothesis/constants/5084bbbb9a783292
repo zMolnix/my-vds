@@ -1,0 +1,4 @@
+# file: E:\Life with the tribe (DEMO)\src\video_analyzer.py
+# hypothesis_version: 6.151.4
+
+[0.7, 2.0, 2000, '%Y%m%d_%H%M%S', '.avi', '.mkv', '.mov', '.mp4', '.webm', 'Extracting metadata', 'Generating report', 'Generating summary', 'INFO', 'Loading video', 'OPENAI_API_KEY', 'Unknown', 'Video Analysis', 'audio', 'audio_model', 'base', 'batch_size', 'bitrate', 'codec', 'config', 'config/config.yaml', 'cpu', 'description', 'device', 'duration', 'encoding', 'end', 'file_size', 'format', 'fps', 'frame_number', 'frame_sampling_rate', 'gpt-4', 'has_speech', 'height', 'language', 'level', 'logging', 'max_tokens', 'model', 'output', 'overwrite', 'path', 'progress_bar', 'r', 'scene_change', 'segments', 'start', 'step', 'summarization', 'summarizer', 'supported_formats', 'temperature', 'text', 'timestamp', 'transcription', 'txt', 'utf-8', 'video', 'visual', 'visual_model', 'w', 'whisper_model', 'width']

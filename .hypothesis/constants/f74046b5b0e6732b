@@ -1,0 +1,4 @@
+# file: E:\Life with the tribe (DEMO)\main.py
+# hypothesis_version: 6.151.4
+
+[130, 1024, '%(prog)s 1.0.0', '--config', '--detailed', '--language', '--output', '--quiet', '--verbose', '--version', '--video', '-V', '-c', '-d', '-l', '-o', '-q', '-v', '.avi', '.mkv', '.mov', '.mp4', '.webm', '=', '__main__', 'audio', 'auto', 'language', 'r', 'src', 'store_true', 'utf-8', 'version', 'video-analyzer']

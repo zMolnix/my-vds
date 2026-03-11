@@ -1,0 +1,4 @@
+# file: E:\Life with the tribe (DEMO)\src\data_models.py
+# hypothesis_version: 6.151.4
+
+[0.0, 1.0, 4.0, 1024, '-', '=', 'AUDIO TRANSCRIPTION', 'End of Report', 'Full Transcription:', 'KEY POINTS', 'SUMMARY', 'TIMELINE', 'VIDEO INFORMATION', 'audio_language', 'completeness_score', 'file_size_mb', 'frames_analyzed', 'generated_at', 'has_audio', 'key_points_count', 'scene_changes', 'video_duration', 'video_resolution', 'word_count']

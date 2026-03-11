@@ -1,0 +1,4 @@
+# file: E:\Life with the tribe (DEMO)\src\visual_analyzer.py
+# hypothesis_version: 6.151.4
+
+[0.3, 2.0, 255.0, 'Invalid video FPS', 'cpu', 'cuda', 'description', 'frame_number', 'pt', 'scene_change', 'timestamp']

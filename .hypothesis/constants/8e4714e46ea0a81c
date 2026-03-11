@@ -1,0 +1,4 @@
+# file: E:\Life with the tribe (DEMO)\src\video_loader.py
+# hypothesis_version: 6.151.4
+
+[1024, ', ', '.avi', '.mkv', '.mov', '.mp4', '.webm', '0/1', 'bit_rate', 'bitrate', 'codec', 'codec_name', 'codec_type', 'duration', 'file_size', 'format', 'fps', 'height', 'path', 'r_frame_rate', 'rb', 'size', 'streams', 'unknown', 'video', 'width']

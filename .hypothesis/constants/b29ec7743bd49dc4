@@ -1,0 +1,4 @@
+# file: E:\Life with the tribe (DEMO)\src\audio_analyzer.py
+# hypothesis_version: 6.151.4
+
+[0.0, '.wav', '16000', 'audio_path', 'base', 'cpu', 'detected_language', 'end', 'has_speech', 'language', 'pcm_s16le', 'segment_count', 'segments', 'start', 'text', 'transcription', 'unknown', 'video_path']
